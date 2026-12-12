@@ -45,3 +45,7 @@ For geometry-only inspection, use `SKIP_AO=1 npm run models`. Run `python3 blend
 - [Lucide](https://lucide.dev/) icons are distributed under ISC, including Feather components under MIT.
 
 The distribution includes [third-party notices](public/maps/LICENSES.txt) for the font, icons and runtime code.
+
+## Images and sound
+
+The landing image and Open Graph crop are original Cycles renders of the Blender scene, using the same materials as the tour. The favicon and outline house mark are original SVG paths. The muted-by-default click and motor sounds are generated with Web Audio. No video frames, third-party furniture models or recorded sounds are included.

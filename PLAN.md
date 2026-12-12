@@ -37,3 +37,11 @@ World units are metres, with x east, y up, z south. The street is south. The 16 
 3. Extend the hardware family to the remaining rooms. Use procedural scene graphs for moving parts and tool paths. Keep appliance and mobile states local to their modules.
 4. Connect live markers, plan, cutaway, tour, privacy controls and a 06:00 to midnight schedule. Check all query links and transitions.
 5. Tune materials, lighting, audio and touch interaction. Verify the production build at its repository base and capture reference frames. Keep git milestones for the shell, first arm, full installation and release. Publish to GitHub Pages via Actions when the repository is writable, then recheck the public build.
+
+## As built
+
+The completed set has eleven units. Parcel locker, tidy unit, sink-side arm, fridge bar, shelf scales, laundry unit, bin carrier, EV charger, two toilet arms and one shower wiper are registered in the tour. The house has thirteen selectable floor regions including the hall, pantry, closet and en suite. A slider controls daylight and can start the scheduled tasks.
+
+The foyer has a blue-grey wall above painted paneling, with a print and a vase of cosmos. The kitchen has inset cream doors, a patterned runner and a bowl of lemons. Low daylight reaches the seating area. These changes follow the supplied walkthrough reference. The reference video is not distributed.
+
+Blender exports the shell, built-ins and soft furnishings in three Meshopt GLBs. The static mesh assets carry baked occlusion in a second UV set. React manages controls, with direct Three.js animation and analytic two-link inverse kinematics for the arms. This keeps collisions, glides, tools and moving props on one simulation clock. The optional prep rail was omitted. Task durations in the tour are compressed. The bed is the laundry handoff point, and a single wide drawer beside the dishwasher receives the clean load.
