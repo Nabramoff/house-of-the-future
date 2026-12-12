@@ -1,0 +1,6 @@
+{
+  "name":"house-of-the-future","private":true,"version":"1.0.0","type":"module",
+  "scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview","models":"bash blender/build.sh","test":"node --import tsx --test tests/*.test.ts"},
+  "dependencies":{"three":"0.180.0","react":"19.2.1","react-dom":"19.2.1","lucide-react":"0.553.0","@fontsource-variable/manrope":"5.2.8"},
+  "devDependencies":{"@types/three":"0.180.0","@types/react":"19.2.7","@types/react-dom":"19.2.3","@types/node":"24.10.1","vite":"7.2.7","typescript":"5.9.3","tsx":"4.20.6","@gltf-transform/cli":"4.3.0"}
+}
