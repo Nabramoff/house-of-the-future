@@ -6,3 +6,5 @@ __pycache__
 *.pyc
 .DS_Store
 .env*
+public/social.glb
+public/suite.glb

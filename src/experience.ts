@@ -5,6 +5,8 @@ import {at,byId,rooms,type Room} from './rooms'
 import {panels} from './panels'
 import type {Unit,V,View} from './types'
 import {create as baths} from './units/bath'
+import {create as services} from './units/services'
+import {create as mobiles} from './units/mobile'
 
 type Page='rooms'|'panel'|'note'|'help'|'clock'|''
 type Run={u:Unit,p:number,option:number}
@@ -75,7 +77,7 @@ export class Experience {
   async init(){
     await this.world.init()
     const ctx=this.world.ctx
-    this.units=this.world.units=[...baths(ctx)]
+    this.units=this.world.units=[...baths(ctx),...services(ctx),...mobiles(ctx)]
     this.units.sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id))
     this.units.forEach(u=>u.update(0,0))
     this.refreshPanel=panels(this.world)
@@ -416,7 +418,7 @@ export class Experience {
     }
     for(const u of this.units){
       const v=u.position?.()||u.marker
-      place(u.id,v,this.doll||(!this.selected&&(this.room.id===u.room||this.active.has(u.id))&&vec(v).distanceTo(p)<4.3))
+      place(u.id,v,this.doll||(!this.selected&&(this.room.id===u.room||this.active.has(u.id))&&vec(v).distanceTo(p)<(u.room==="garage"?5.6:4.3)))
     }
     place('panel',[.95,1.405,6.88],!this.selected&&!this.doll&&this.room.id==='entry')
     place('switch',[-2.79,.68,-6.20],!this.selected&&!this.doll&&this.room.id==='bedroom')
