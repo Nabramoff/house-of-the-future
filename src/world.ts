@@ -17,7 +17,7 @@ export class World {
   units:Unit[]=[]
   locked=false
   sun=new T.DirectionalLight(0xffebcb,3)
-  sky=new T.HemisphereLight(0xfffbf1,0xd4c1a8,1)
+  sky=new T.HemisphereLight(0xfffbf1,0xf5e8d7,1)
   lamps:T.PointLight[]=[]
   background!:T.Texture
   ctx:Context={
@@ -65,7 +65,7 @@ export class World {
     box(this.outside,4.99,-.07,9.45,5.52,.125,4.93,'plaster:#b0aaa1')
     box(this.outside,0,-.128,14,40,.10,4.32,'#575755')
     box(this.outside,0,-.076,9.39,1.52,.136,4.9,'stone')
-    box(this.outside,0,-.12,0,31,.065,25,'#657246')
+    box(this.outside,0,-.12,8.62,23,.065,7,'#657246')
     batch(this.outside)
     this.sun.castShadow=true
     const res=innerWidth<750?1024:2048
@@ -93,8 +93,8 @@ export class World {
     this.sun.position.set(10*Math.cos((minute-360)*Math.PI/830),3+day*6,-16)
     this.sun.intensity=3.8*day**.44
     this.sky.color.set('#f8faff').lerp(new T.Color('#ffdebd'),1-dayFactor)
-    this.sky.intensity=.45+.82*dayFactor
-    this.scene.environmentIntensity=.14+.64*dayFactor
+    this.sky.intensity=.38+.58*dayFactor
+    this.scene.environmentIntensity=.14+.39*dayFactor
     this.scene.backgroundIntensity=.045+dayFactor*1.36
     this.sun.shadow.needsUpdate=true
     this.lamps.forEach(l=>l.intensity=.3+6*(1-dayFactor))
